@@ -1,0 +1,18 @@
+{
+  "name": "agy-file-dock",
+  "displayName": "AGY File Dock — 类 Codex 输出文件快捷卡片",
+  "version": "1.0.0",
+  "description": "在回答末尾内联渲染类 Codex 交互式输出文件窗口，支持一键使用系统默认应用打开文件、在资源管理器中定位并高亮选中文件、侧边栏预览与路径复制。",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Howardyh",
+    "url": "https://github.com/Howardyh"
+  },
+  "homepage": "https://github.com/Howardyh/agy-file-dock#readme",
+  "repository": "https://github.com/Howardyh/agy-file-dock",
+  "suggestedPrompts": [
+    "生成一份示例 Markdown 报告并在末尾展示输出文件卡片",
+    "导出测试 CSV 数据并在回答末尾提供一键打开与定位窗口",
+    "用文件卡片展示指定目录下的核心输出文件"
+  ]
+}

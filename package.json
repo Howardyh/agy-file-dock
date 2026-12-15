@@ -1,0 +1,25 @@
+{
+  "name": "agy-file-dock",
+  "version": "1.0.0",
+  "description": "Codex-style inline output file launcher & file manager reveal MCP App plugin for Google Antigravity.",
+  "type": "module",
+  "author": "Howardyh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Howardyh/agy-file-dock.git"
+  },
+  "homepage": "https://github.com/Howardyh/agy-file-dock#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build:ui": "node scripts/build-ui.mjs",
+    "test": "node tests/offline.test.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "esbuild": "^0.25.0",
+    "zod": "^3.25.0"
+  }
+}
